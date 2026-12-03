@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f32">
+  <meta name="description" content="Discover and order from the best restaurants around you with Silver Doddles. One marketplace, endless flavours.">
+  <title>Silver Doddles — Good food. Your way.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#" aria-label="Silver Doddles home"><span class="brand-icon">S<span>.</span></span><span class="brand-word">silver <b>doddles</b><small>GOOD FOOD. YOUR WAY.</small></span></a>
+  <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav" id="mainNav"><a href="#restaurants">Restaurants</a><a href="#how">How it works</a><a href="#partner">Become a partner</a></nav>
+  <div class="header-actions">
+    <button class="location-btn" id="locationBtn"><span>⌖</span><span><small>DELIVERING TO</small><b id="locationText">Nairobi, Kenya</b></span><i>⌄</i></button>
+    <button class="cart-btn" id="openCart"><span class="bag-icon">▢</span> Basket <span class="cart-count" id="cartCount">0</span></button>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR CITY, YOUR FLAVOURS</div>
+      <h1>Good food.<br><em>Great mood.</em><br>Delivered.</h1>
+      <p class="hero-lead">Your favourite meals from the restaurants you love — all in one place. Discover something delicious and get it brought to your door.</p>
+      <form class="searchbar" id="searchForm"><span class="search-symbol">⌕</span><input id="searchInput" type="search" placeholder="Search restaurants, meals or cuisines..." aria-label="Search restaurants, meals or cuisines"><button type="submit">Find food <span>→</span></button></form>
+      <div class="hero-proof"><span class="proof-avatars">● ● ●</span><span>Local restaurants. Endless choices.</span><span class="proof-star">✦</span></div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-food"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1100&q=90" alt="A colourful bowl of fresh food"></div>
+      <div class="floating-card fresh-card"><span class="fresh-icon">✳</span><span><b>Freshly made</b><small>Just the way you like it</small></span></div>
+      <div class="floating-card delivery-card"><span class="delivery-icon">⌁</span><span><b>At your doorstep</b><small>Track your good mood</small></span></div>
+      <div class="hero-sparkle">✦</div>
+    </div>
+    <div class="hero-bottom-note">A MARKETPLACE MADE FOR FOOD LOVERS <span>✳</span></div>
+  </section>
+
+  <section class="trust-strip" aria-label="Marketplace benefits">
+    <div><span class="trust-icon">⌂</span><span><b>Local favourites</b><small>Discover places around you</small></span></div>
+    <div><span class="trust-icon">♡</span><span><b>Plenty of choice</b><small>One home for many menus</small></span></div>
+    <div><span class="trust-icon">↗</span><span><b>Easy ordering</b><small>Your next meal in a few taps</small></span></div>
+    <div><span class="trust-icon">✳</span><span><b>Made for everyone</b><small>Independent restaurants welcome</small></span></div>
+  </section>
+
+  <section class="discover section" id="restaurants">
+    <div class="section-top"><div><div class="eyebrow dark">A LITTLE SOMETHING FOR EVERY CRAVING</div><h2>What sounds <em>delicious?</em></h2><p>Explore the menus and restaurants bringing flavour to your neighbourhood.</p></div><div class="section-arrows"><span class="live-dot"></span> <span id="resultsLabel">6 restaurants to explore</span></div></div>
+    <div class="category-row" id="categories">
+      <button class="category-chip active" data-category="All"><span>✦</span> Everything</button>
+      <button class="category-chip" data-category="Pizza">🍕 <span>Pizza</span></button>
+      <button class="category-chip" data-category="Burgers">🍔 <span>Burgers</span></button>
+      <button class="category-chip" data-category="African">🍛 <span>African</span></button>
+      <button class="category-chip" data-category="Chicken">🍗 <span>Chicken</span></button>
+      <button class="category-chip" data-category="Healthy">🥗 <span>Healthy</span></button>
+      <button class="category-chip" data-category="Desserts">🍰 <span>Desserts</span></button>
+    </div>
+    <div class="restaurant-heading"><div><div class="eyebrow dark">THE NEIGHBOURHOOD LINE-UP</div><h3>Restaurants around you</h3></div><span class="small-note">Handpicked for your next craving</span></div>
+    <div class="restaurant-grid" id="restaurantGrid" aria-live="polite"></div>
+    <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>No matches just yet</h3><p>Try another food, restaurant or category.</p><button class="outline-btn" id="clearSearch">Clear filters</button></div>
+  </section>
+
+  <section class="how-section section" id="how">
+    <div class="how-intro"><div class="eyebrow">GOOD FOOD, WITHOUT THE FUSS</div><h2>From craving<br>to <em>doorstep.</em></h2><p>We bring different restaurants together, so you can spend less time searching and more time enjoying.</p><a href="#restaurants" class="lime-btn">Explore restaurants <span>→</span></a></div>
+    <div class="steps">
+      <article class="step"><span class="step-number">01</span><span class="step-icon">⌕</span><h3>Find your flavour</h3><p>Browse local restaurants and discover menus that make you hungry.</p></article>
+      <article class="step"><span class="step-number">02</span><span class="step-icon">＋</span><h3>Build your basket</h3><p>Choose your favourites, check your order and add delivery details.</p></article>
+      <article class="step"><span class="step-number">03</span><span class="step-icon">⌁</span><h3>Enjoy the delivery</h3><p>Your restaurant prepares the food and a rider brings it to you.</p></article>
+    </div>
+  </section>
+
+  <section class="partner-section section" id="partner">
+    <div class="partner-art"><div class="partner-circle">S<span>.</span></div><span class="partner-sticker">GOOD FOOD<br>DESERVES<br>TO BE FOUND ✳</span></div>
+    <div class="partner-copy"><div class="eyebrow dark">FOR RESTAURANTS & FOOD BUSINESSES</div><h2>Your kitchen.<br><em>More customers.</em></h2><p>Are you running a restaurant, café, bakery or food business? Join Silver Doddles and let more people discover what you make best.</p><a href="mailto:partners@silverdoddles.example" class="dark-btn">Become a restaurant partner <span>→</span></a></div>
+  </section>
+  <section class="closing-banner"><div><div class="eyebrow">YOUR NEXT FAVOURITE IS WAITING</div><h2>Make today a little<br><em>more delicious.</em></h2></div><a href="#restaurants" class="lime-btn">Order something good <span>→</span></a></section>
+</main>
+<footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="#"><span class="brand-icon">S<span>.</span></span><span class="brand-word">silver <b>doddles</b><small>GOOD FOOD. YOUR WAY.</small></span></a><p>Bringing your city's food scene closer,<br>one delivery at a time.</p><div class="footer-links"><a href="#restaurants">Restaurants</a><a href="#how">How it works</a><a href="#partner">Partner with us</a><a href="mailto:hello@silverdoddles.example">Contact</a></div></div><div class="footer-bottom"><span>© 2026 Silver Doddles. Marketplace demo.</span><span>Made for food lovers <b>✳</b></span></div></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Your basket" aria-hidden="true">
+  <div class="drawer-head"><div><div class="eyebrow dark">YOUR GOOD FOOD LINE-UP</div><h2>Your basket <span id="drawerCount">(0)</span></h2></div><button class="close-btn" id="closeCart" aria-label="Close basket">×</button></div>
+  <div class="cart-restaurant" id="cartRestaurant"></div>
+  <div class="cart-items" id="cartItems"><div class="cart-empty"><span>♡</span><b>Your basket is taking a little break.</b><small>Add something delicious to get started.</small></div></div>
+  <div class="cart-summary"><div><span>Subtotal</span><b id="subtotal">KSh 0</b></div><div><span>Delivery fee</span><b id="deliveryFee">KSh 0</b></div><div class="total"><span>Total</span><b id="total">KSh 0</b></div><button class="checkout-btn" id="checkoutBtn">Continue to checkout <span>→</span></button><small class="demo-note">Demo checkout — no payment will be collected.</small></div>
+</aside>
+
+<div class="modal-wrap" id="menuModal" aria-hidden="true"><div class="modal-card menu-modal"><button class="close-btn modal-close" data-close="menuModal" aria-label="Close menu">×</button><div id="menuContent"></div></div></div>
+<div class="modal-wrap" id="checkoutModal" aria-hidden="true"><div class="modal-card checkout-modal"><button class="close-btn modal-close" data-close="checkoutModal" aria-label="Close checkout">×</button><div class="eyebrow dark">ALMOST THERE</div><h2>Delivery details</h2><p class="modal-lead">Where should we bring your order?</p><form id="checkoutForm" class="checkout-form"><label>Your name<input name="name" required placeholder="e.g. Alex Mwangi"></label><label>Phone number<input name="phone" type="tel" required placeholder="07XX XXX XXX" pattern="[0-9+() -]{9,16}"></label><label>Delivery address<textarea name="address" required placeholder="Building, street, area and any helpful directions"></textarea></label><label>Payment method<select name="payment"><option value="cash">Cash on delivery (demo)</option><option value="mpesa">M-Pesa (not connected in demo)</option></select></label><div class="checkout-total"><span>Order total</span><b id="checkoutTotal">KSh 0</b></div><button class="checkout-btn" type="submit">Place demo order <span>→</span></button><small class="demo-note">This prototype does not send orders or collect payments.</small></form></div></div>
+<div class="modal-wrap" id="locationModal" aria-hidden="true"><div class="modal-card location-modal"><button class="close-btn modal-close" data-close="locationModal" aria-label="Close location">×</button><div class="eyebrow dark">DELIVERY AREA</div><h2>Where are you hungry?</h2><p class="modal-lead">Set your area to personalise the marketplace.</p><form id="locationForm"><label>Town or neighbourhood<input id="locationInput" required value="Nairobi, Kenya" placeholder="e.g. Westlands, Nairobi"></label><button class="checkout-btn">Save delivery area</button></form></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
